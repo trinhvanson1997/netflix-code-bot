@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*password*.txt
+
+# Runtime data (contains codes, device names and account pages)
+*.db
+*.db-*
+dumps/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

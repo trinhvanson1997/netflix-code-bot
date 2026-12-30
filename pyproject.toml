@@ -1,0 +1,14 @@
+[project]
+name = "netflix-code-bot"
+version = "0.1.0"
+description = "Telegram bot that retrieves Netflix temporary access codes from Gmail"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot==21.6",
+    "requests==2.32.3",
+    "python-dotenv==1.0.1",
+]
+
+[tool.uv]
+package = false
